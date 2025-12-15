@@ -1,0 +1,15 @@
+pandas
+numpy
+scipy
+scikit-learn
+pyyaml
+matplotlib
+torch
+stable-baselines3
+vectorbt
+yfinance
+requests
+transformers
+datasets
+alpaca-trade-api
+mlflow
